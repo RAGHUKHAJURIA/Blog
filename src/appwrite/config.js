@@ -2,7 +2,7 @@ import { data } from "react-router-dom";
 import conf from "../conf/conf";
 import { Client, ID, Databases, Storage, Query } from "appwrite";
 import { configs } from "eslint-plugin-react-refresh";
-import { FlatESLint } from "eslint/use-at-your-own-risk";
+
 
 export class Service{
     client = new Client();
